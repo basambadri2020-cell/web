@@ -1,0 +1,125 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+ body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom,#111,#222);
+ }
+
+.container{
+          background: rgba(255, 255, 255, 0.1);
+          height: 90%;
+          width: 90%;
+          border-radius: 30px;
+        
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+.container .logo a{
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+    text-transform: capitalize;
+    letter-spacing: 3px;  
+     font-weight: 800;
+}
+
+ul{
+    
+    list-style: none; 
+}
+
+li{
+ display: inline-block;
+ margin-right: 20px;
+}
+
+li a{
+     text-decoration: none;
+     color: white;
+     font-size: 18px;
+}
+
+li a:hover{
+    color:rgb(255, 0, 0);
+}
+
+body::after{
+    background-color: rgb(255, 0, 0);
+    content:' ';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    clip-path: circle(40% at right 70%);
+    z-index: -1;
+}
+
+.content{
+    display: flex;
+    width: 80%;
+    height: 100%;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 20px;
+}
+
+.container .text{
+    width: 40%;
+}
+
+.container .text h2{
+    color: white;
+    font-size: 30px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+.container .text p{
+    color: white;
+    line-height: 25px;
+    text-transform: capitalize;
+    padding: 20px 0;
+}
+
+.container .img{
+    width: 40%;
+}
+
+.container img{
+    width: 400px;
+}
+
+@media (min-width:661px) and (max-width:950px){
+    .container img{
+        width: 300px;
+    }
+}
+
+@media (max-width:661px){
+    .content , nav {
+        flex-direction: column;
+        justify-content: center;
+        
+    }
+
+  .container .text, .img{
+       width: 100%;
+  }
+   .container img{
+        width: 250px;
+    }
+
+    body::after{
+    clip-path: circle(40% at bottom);
+}
+}
